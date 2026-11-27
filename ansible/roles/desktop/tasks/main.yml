@@ -39,6 +39,9 @@
       - plocate
       - brave-origin-bin
       - obsidian
+      - qbittorrent
+      - fuse2
+      - paru
       # Graphics (AMD + 32-bit Multilib)
       - mesa
       - vulkan-radeon
@@ -58,6 +61,7 @@
       # Fonts
       - noto-fonts
       - noto-fonts-emoji
+      - noto-fonts-cjk
       - ttf-liberation
       - ttf-meslo-nerd
       # Gaming
