@@ -15,7 +15,6 @@
       - ufw-extras
       - tailscale
       - smartmontools
-      - cpupower
       - cachyos-settings
       - dmemcg-booster
     state: present
